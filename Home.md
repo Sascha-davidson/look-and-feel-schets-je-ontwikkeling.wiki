@@ -15,3 +15,7 @@ Voor deze opdracht hebben ik onderdelen verzamelen met informatie voor jouw praa
 
 ## Een idee uitwerken
 
+![20230107_210815](https://user-images.githubusercontent.com/112861160/211168811-e3a65b27-7d5e-44f5-912c-764b4c0f237a.png)
+
+
+

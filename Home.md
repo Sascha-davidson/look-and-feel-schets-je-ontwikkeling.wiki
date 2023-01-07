@@ -5,6 +5,9 @@ Voor deze opdracht hebben ik onderdelen verzamelen met informatie voor jouw praa
 ![20221121_150428](https://user-images.githubusercontent.com/112861160/206460310-296149a5-ef99-4649-9a26-188ca57e4857.jpg)
 
 ## Meerdere ideeën schetsen
+-1 videogame
+-2 fietsen
+-3 map
 
 ![ontwikeling](https://user-images.githubusercontent.com/112861160/206460845-6081b31d-7bd0-4f95-b3ab-f6bf7df6fcbc.png)
 

@@ -1,4 +1,4 @@
-## Begin van de opdracht
+## Verzamelen van informatie voor jouw praatplaat + Structureren
 
 Voor deze opdracht hebben ik onderdelen verzamelen met informatie voor jouw praatplaat. Dit hebben we met stikie note's gedaan. daarna gingen we de stikie notes in een time line zeten. Hierdoor kregen we een beeld van onze ontwikelingen. boven in is het begin van de tijdline en onder eindigt het. 
 
